@@ -1,0 +1,48 @@
+name: "Demander un accès / Request access"
+description: "Demande publique à Teo Alletz pour Janus ou DESI / Public request to Teo Alletz for Janus or DESI"
+title: "[Access] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Cette demande sera publique.** Indique le sujet dans le titre. Ne publie ni courriel, ni coordonnées, ni fichier, ni information confidentielle.
+
+        **This request will be public.** Add a topic to the title. Do not include email addresses, contact information, files or confidential material.
+  - type: dropdown
+    id: project
+    attributes:
+      label: "Projet / Project"
+      options:
+        - "Janus / Pantheon+"
+        - "DESI DR2"
+        - "Les deux projets / Both projects"
+    validations:
+      required: true
+  - type: dropdown
+    id: material
+    attributes:
+      label: "Éléments demandés / Requested materials"
+      multiple: true
+      options:
+        - "Rapport ou article / Report or article"
+        - "Figure"
+        - "Calculs ou résultats numériques / Calculations or numerical results"
+        - "Code"
+        - "Autre / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: "Objectif scientifique / Research purpose"
+      description: "Précise le document ou le résultat et ce que tu souhaites vérifier. / Identify the document or result and what you want to check."
+      placeholder: "Je souhaite reproduire… / I would like to reproduce…"
+    validations:
+      required: true
+  - type: checkboxes
+    id: public-request
+    attributes:
+      label: "Confidentialité / Privacy"
+      options:
+        - label: "Je comprends que ma demande est publique et que Teo Alletz doit approuver tout partage. / I understand that this request is public and that Teo Alletz must approve any sharing."
+          required: true
