@@ -1,6 +1,8 @@
 name: "Demander un accès / Request access"
 description: "Demande publique à Teo Alletz pour Janus ou DESI / Public request to Teo Alletz for Janus or DESI"
 title: "[Access] "
+assignees:
+  - Flasher1717
 body:
   - type: markdown
     attributes:
